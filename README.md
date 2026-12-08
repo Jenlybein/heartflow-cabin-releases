@@ -4,10 +4,10 @@ Official public binary distribution and Ed25519-signed update manifest repositor
 
 ## Available Packages
 
-Each release provides verified builds for all three desktop targets:
+Each release provides two clean, unambiguous packages per desktop platform:
 
-- **Windows AMD64 (x64)**: NSIS installer (`*-windows-amd64-setup.exe`), portable archive (`*-windows-amd64-portable.zip`), and standalone Tier 2 binary (`*-windows-amd64.exe`)
-- **Windows ARM64 (aarch64)**: NSIS installer (`*-windows-arm64-setup.exe`), portable archive (`*-windows-arm64-portable.zip`), and standalone Tier 2 binary (`*-windows-arm64.exe`)
+- **Windows AMD64 (x64)**: Bilingual MUI2 guided installer (`*-windows-amd64-setup.exe`) and portable archive (`*-windows-amd64-portable.zip`)
+- **Windows ARM64 (aarch64)**: Bilingual MUI2 guided installer (`*-windows-arm64-setup.exe`) and portable archive (`*-windows-arm64-portable.zip`)
 - **macOS Apple Silicon (ARM64)**: Drag-and-drop installer (`*-macos-arm64.dmg`) and portable bundle (`*-macos-arm64-portable.tar.gz`)
 
 ## Integrity Verification
