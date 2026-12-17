@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:49:14Z",
+  "generated_at": "2026-12-17T19:27:09Z",
   "categories": [
     "productivity",
     "desktop",
@@ -28,9 +28,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-calendar-0.2.6-windows-amd64.zip",
-          "sha256": "1fe2992d1f5911dc8469f4ea220ded942fd504321a6809d477c808d6d8148eea",
-          "ed25519_sig": "tNyHkSOT+aU8v8un5GWUv4lY4DpPBoPLf3jFGD/BZzI+xFBFg80VDEZGoSGu/GotQLAqOxKP9h18W8NAwp0jCg==",
-          "size_bytes": 2102141
+          "sha256": "4e09d53ad575468c3d48550e15d75b3cdcd12d3540c23d923734a93c65a38481",
+          "ed25519_sig": "saTVK4L1hb8+Fe6ECQuVy6nvKLQJRUhUxt3b2gaXBb5br2nQ0neeCe7shDTIfwgou53DgtQW3jTgjNq27gXYAw==",
+          "size_bytes": 2246525
         }
       }
     },
