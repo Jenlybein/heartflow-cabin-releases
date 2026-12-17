@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_weather.dll",
-      "sha256": "682923c207430ae8615e4aee75d4f4e8d169e6d9cbd6622cd8a62ec7101b40ad",
-      "ed25519_sig": "2oOQQgrGEXGrBUYo4wh5pom7ivuDb7MmtKT8yuANGU1QBqgScwkpfQpEphjAjrSnr/r0LDgbVcyNngJrmnZgCg=="
+      "sha256": "d9d49878a959954d69e09dbbe1e4a35e4d7113c388212a6fba34bac11050ba71",
+      "ed25519_sig": "zoZ/bdHI+Smrkc9O7kYIubo//Vg7j0j4Qn3U/IgyAdxWDQZtg+QblMcHzj3/qrP1uhxm4Hzlw6z1VkU/30b+AQ=="
     }
   },
   "capabilities": [

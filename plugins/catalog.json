@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T15:02:12Z",
+  "generated_at": "2026-12-17T16:42:48Z",
   "categories": [
     "productivity",
     "desktop",
@@ -28,8 +28,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-calendar-0.2.6-windows-amd64.zip",
-          "sha256": "30dec945ce279e304a6da6a2405f59da9ea716607b17f6bf90b2f1ed36b952d3",
-          "ed25519_sig": "3n/LaHnj3PAyMGERbaLZ8Dm+b/gTDypmZ5nn21qnax0nrpxVmS44w6my/cyt4T7Eif9AXc1TeUZrWwbegDHmAA==",
+          "sha256": "8205c3230da12192c50a27937b258f55c046acec8e892f659b2efdd09e8e655c",
+          "ed25519_sig": "J6/DV9T8mjRp8SQYaArmL/ugP6/K6KLVmH55Q9b1I/Xyc97rlgstZ7MnWZk2XJuut7e1p4xDywK6mN1E1lTUCg==",
           "size_bytes": 1981821
         }
       }
@@ -54,9 +54,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-capture-0.2.6-windows-amd64.zip",
-          "sha256": "ad7972eb7807ac0f7e237f7dcd9cc2eb408c0538375242ebc23f9a62185ba197",
-          "ed25519_sig": "mBuBnK3OUuL5r5HOwujd4NPmSHVO5qMcduhImpkQPCMJM/sRMmcRfUogvztXC+I/yjHtWY4WMjKDXXaBLh7NCw==",
-          "size_bytes": 3738561
+          "sha256": "330d15bf967e6981279abe937ab54c6c59f25633ec9962584e267fecd04213af",
+          "ed25519_sig": "i9C+CexffyZbjFdUzBexpClivwSJnEu5uLoyCB+hIr2D4VppWMG4bCjRT21bVCG/JU9+7WMu2Li06QEVMdrgBw==",
+          "size_bytes": 3740609
         }
       }
     },
@@ -80,9 +80,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-clipboard-0.2.6-windows-amd64.zip",
-          "sha256": "6e6d9cc1642338392ca9a715f58b2ddda337458d2c37c9997c632783b3ebb704",
-          "ed25519_sig": "BhWsc0+Pn9oQrH5NbbdKH3AaRpSmObPWyWmo/TqrGzziFTF9pkYxTB3bQ5a9pIZHXf6odrCt7CrfIr0RMvUaAw==",
-          "size_bytes": 6617474
+          "sha256": "43e47e4f7a45c88d3ce610e3500b629bc16b75a7a38aba31d1f35bc132a7abee",
+          "ed25519_sig": "GgU9DWVI7Fo/Yjfks8F+MdDHX3yXBPYetk3ITaG4JQEoMef8w5W7WmezjTrboVQtls4tyA00/cuYH+w7wAusAQ==",
+          "size_bytes": 6617986
         }
       }
     },
@@ -106,9 +106,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-desktop-organizer-0.2.6-windows-amd64.zip",
-          "sha256": "59f87333f83d71c4a6ef782b42956e513c96dcb8b1c21470043b9be34df50085",
-          "ed25519_sig": "okgtvVB94FvQ2up9g09aMS8x+k769SY2UsGbzuPoIb6LMCk+qIxmOeY5YfGoy+FyMQ4dM4/wcwxVmttiXTN8Cg==",
-          "size_bytes": 1873845
+          "sha256": "4021f040e0b591e28a9dec8677d4b4c8a08f9851a0abba92cdb3042ff2aedc78",
+          "ed25519_sig": "LsCD5H1mwujWapcQNUzBRG39omc9kT4xYKSvnJr5NWXR0T+143pD3Ad9qU6xjnYtY7Di9bLoVdruP+bh8hEbAw==",
+          "size_bytes": 1874357
         }
       }
     },
@@ -132,8 +132,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-dock-0.2.6-windows-amd64.zip",
-          "sha256": "f6d290725fa563600d8f02234580e8212b7b7f6925e7ea598ec8d175c58a1a73",
-          "ed25519_sig": "HrkMdS/67l0CXJWMOCA/XVf+6g5ch1ZHzBWgddEpOH4V1K0qNk8R4LOLZ+izlRRYMVHEIMmOdJT93xh69YC3Aw==",
+          "sha256": "5b76fe6306537e23a74e5a7e8b49862ca1a53b8b5ffae93299901c806a2828da",
+          "ed25519_sig": "xrtwhaJkW89CVveGPnvEsZm2uNphEUiz3lwm9+7BnTK72qDtMOhLtFBhvH0PMghre/78lm34it3lSasuT5lmBA==",
           "size_bytes": 2130058
         }
       }
@@ -158,8 +158,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-file-box-0.2.6-windows-amd64.zip",
-          "sha256": "04edb772375c5b4a9add535304bac825dfc44ea4b314604ff6d4b987ab18ee78",
-          "ed25519_sig": "zy4WKhkL4KTnr2u4jytzM4wCkz4S+oDxP7GPHBoifE0o+yAHk2ukl8Sdv4T6lRQWXo2C2gX4LtF67MukiATrCw==",
+          "sha256": "eb6176b2e1e10df9365433b90d6bb6aa941e04c1bf9676d95c890cd71bbdc259",
+          "ed25519_sig": "5TlGdgqMw58WBz8MDjEL6FPBjuwESKlObWjd3XBzchpIIL77nlzvc5/xDMLDhZWMxg1BEyRnmNTKYXlDcrKRDw==",
           "size_bytes": 1575978
         }
       }
@@ -184,9 +184,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-focus-0.2.6-windows-amd64.zip",
-          "sha256": "ca0ca66a9e9ce857a302871e53cec50f2483b28068566a50286af1e3c0f135f9",
-          "ed25519_sig": "uw5uliXgHe/1FNlmTnCJ1AIoom+RY4gFZUUtt7ibTCnU5+/2wf2kq3TIIXg9MNXLvCTvOdhhzGauOzAb0SEzAg==",
-          "size_bytes": 490147
+          "sha256": "f07716448f06ea9440195e2f8b36abc3f66553821fa0f5a9b69dc65d1848eb36",
+          "ed25519_sig": "Ofk8eTyvOWchtbFPXcldeLRQiUlonsNx84uRX80YO2F6mcG7NENQnjS6QkUxBsCFscVK9SAbS4GDRBzK9u/4AA==",
+          "size_bytes": 535203
         }
       }
     },
@@ -210,9 +210,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-health-0.2.6-windows-amd64.zip",
-          "sha256": "ff0104c8f928191025c94abc141b64e4d0b2f7d70a3870d5ab9fb9cc1335522a",
-          "ed25519_sig": "xUFBPvUkJy3KUtF5GYk7vUYFUrACAYFYMR7q9AquQtsddi5Gt55Mk2Nnh6No7S+uMN4ESZw5rRkyMq788GG5Dw==",
-          "size_bytes": 659114
+          "sha256": "f25fec3ae32c3b462f0667d0d2fd43b6c9a45fec1614c044eecf40106e0b9452",
+          "ed25519_sig": "qtoAuersZnWd4UvbT+uRUq87TQEKWeoWlPTbMyRpPOW0XGtxAvwCs9SUDappF2JtI9dnYLfNkt17tjn3GlpOCw==",
+          "size_bytes": 690346
         }
       }
     },
@@ -236,8 +236,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-mail-0.2.6-windows-amd64.zip",
-          "sha256": "0e50449ac985fe7ff830d2f6f308e32e90060faeb338cabfb0d8e928f40a6c59",
-          "ed25519_sig": "dlR4+nlydREHNy1Ubidzbq9qrDn7dXOyqUxfHxckgzXR3mjyhN+/8oacPsvsFNbvjarYZkvmPgNPWe6hgOqXCA==",
+          "sha256": "f1ac8fe61cde67b8a09aa75fee70eef94f5ceb506157a5a45c0e3fd3f007f6da",
+          "ed25519_sig": "tL52mwC+Q6911CU4rh5MjZlKyIMF2uZ3yLyMpSYOD4EvTIGEgbBzldWnT327DgEzE8Z+iIx0vIBUQIV8+zZWAQ==",
           "size_bytes": 3960663
         }
       }
@@ -262,8 +262,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-messenger-0.2.6-windows-amd64.zip",
-          "sha256": "fcc02cedcad8b87d9b48a9aba40617c00934ab835a5e2bc592aceaffc63d0865",
-          "ed25519_sig": "bcbroSfzC5AbQU3GClUCv+mWdKsA9aRVGdYDQ61HGeWYuMcKerKE3u/Emx0j2utrsHTQy/C1wZ0c9FLzlyceAg==",
+          "sha256": "bec692577df8f568c4f65ecd723f8b15ac7481aefe0406e8fefdb038b66657a0",
+          "ed25519_sig": "4K5kWwxXl0UT8ZwbGyJ63JrcuB/s2EU4VGVhYQlp+3M8vhdUYjs++bI6lTiaKvMp2msEZebSAHKSfU+7R4PVBw==",
           "size_bytes": 3174372
         }
       }
@@ -288,8 +288,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-music-0.2.6-windows-amd64.zip",
-          "sha256": "b3d92714a214fd39d5c55092026ffef41c2bb7cd52b3fdfa60db1cbee75b0e19",
-          "ed25519_sig": "eoxyjdAOfR544g6Hc96CDoQPcic6LaPTkLSs9F0qKf172nF2iZsfew0s2GoNep3ohj1MlqFRJSu+Ett/v9rmBA==",
+          "sha256": "85b17eac2ec6fefa9fb25078d5eacabf959190c990ee8da40ff91d310a510f37",
+          "ed25519_sig": "qnYnqqjIdJr/zf8JYYV+BomQq3sp3kl6IUFiw6GjcJKgcZwk5iwpbk+GZJZh7VQaMnlUZgdFDuh52qDJLep2BQ==",
           "size_bytes": 1358015
         }
       }
@@ -314,8 +314,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-performance-0.2.6-windows-amd64.zip",
-          "sha256": "3bb53948833ab6859f6d0bf38a2ee2d85598c9a856fde3ce85afe8afb1108a83",
-          "ed25519_sig": "J/0I2OmxQ7KpC5ny5tp5V3rcuXWlv/C84sYROa1NMxGHs2pw3FpUvFm7vjyandh/mxuWe70WwUU8Igu8aSuUCA==",
+          "sha256": "b8fca84d260e82068ffff577f702a12882c31a89b4c315380ac82dde6c9b96d5",
+          "ed25519_sig": "P7X2Q5XK9biq2NflYjaghyajnymCh+ePOOwuEN7k9vLYU0OsTRYG+WHFiofKwPsuZ16euJHe3p8EVawqbNQKAA==",
           "size_bytes": 1364647
         }
       }
@@ -340,8 +340,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-presenter-0.2.6-windows-amd64.zip",
-          "sha256": "16794b6d801f8007f9a7325aa8bcc099b059b0f249ec1564785b498b69eefc79",
-          "ed25519_sig": "qsN/nPV7Fw7Wwf4UwiOMF7jAHUv0gkbiOFRc4w7IRCMSBDhZI16k8e3RU4onMMbgXLi7GDtSgmNSPoTXxKP5Dg==",
+          "sha256": "26703d90a1609fb506632a728d87a06ec41df0c73856f3437cfd96f64ac9c387",
+          "ed25519_sig": "yDtFrVa9gjpLFmqkNnvPXXQBq18wzZ4oXfrwrQo6t4Jza4wVLAaHRKHDdXS5xyzPJpdhwwpLwQq6nS+SGbLPBQ==",
           "size_bytes": 1453594
         }
       }
@@ -366,8 +366,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-quota-0.2.6-windows-amd64.zip",
-          "sha256": "45e25007ee33c384886137cbd22bc19d9ee3a9c5254ef40e7631aae890b7fc58",
-          "ed25519_sig": "Ud5+ESzapk8WE7tCOxUM6v0sfbhXmOnzGabm+kjU8VxFNZ1ZN3XaUcXbCI+cUCHRgEQzrY/Y3b36l9uuZstkAQ==",
+          "sha256": "6ea094728b341461cf78dfa4ab3c96572a3099f37f25405533217adf62994de2",
+          "ed25519_sig": "l56xd/PSmcn9OKSt2brMzyFFAT50T/ttOiM4dLfNS2GDpoAapyPZXuGdAc6K+yKU1fokgQ+eHfoR0E35frOKAg==",
           "size_bytes": 2038685
         }
       }
@@ -392,8 +392,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-search-launcher-0.2.6-windows-amd64.zip",
-          "sha256": "108a197899737c10e5ef668895cdd5af7725e07dabf314336b31d988e95238a8",
-          "ed25519_sig": "vaq0ADqoLRy0z2jIjS0MbHhnD5d8A1hkT8a132s2ug8sY6r92zpTRFKj3YAO8m297qAHn+0VlM5XIWzAGdXQAA==",
+          "sha256": "9fddf907152ae3f64f3fb634e3bc45b6c24d0e8de04cee81f4b164d6e55c9a40",
+          "ed25519_sig": "QHNNhNUMpIKTelCyMWQ0mkq+9EBl1WJ6I5tgwyDNos3d9PT1hfW/TVkMIRJM/BDGl3T6Vtw4oG+9H0MsbG7NCQ==",
           "size_bytes": 1867744
         }
       }
@@ -418,9 +418,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-selection-0.2.6-windows-amd64.zip",
-          "sha256": "87f619cc9ba3d0d227f35260f3c41a530aaccdd54f726e34dc5480ac4e91f08a",
-          "ed25519_sig": "IalvVy0UwBqQa+soaNEeqOMoiM+MtPy08mIh/gD5Q7zjTpv4UcmhxTeL3ClGIz8nOU093G+4Joza5LtnBNHhDQ==",
-          "size_bytes": 4639752
+          "sha256": "bc9b336a6edb960feacf0b72fbf57d081311d5c3707e0d63c6ecde6123168181",
+          "ed25519_sig": "eIvKwMsg5ndzVPzv6DuDmaA8C+fzB8JxZGoxmuvvOrZElb9j6F07pYIKuvKiSv0o9xQ5y4hg2mkv0o05/Q54Cg==",
+          "size_bytes": 4641288
         }
       }
     },
@@ -444,8 +444,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-system-hud-0.2.6-windows-amd64.zip",
-          "sha256": "62314bfaf4fcf76311dbb2cbe689e17c3987071466311e53b6721fd267f96d69",
-          "ed25519_sig": "2Q+ROKB4QmTcaOVtUyiNb2BOru2kP+ntHQppvRxpGRCcKtXTW9xdavECqVMJsPrT+MiRmFqjyTI73kCmWKjhAQ==",
+          "sha256": "454be1850767c06d79f4d8fc1f2bf0cb03779514f354575f89c6cab7bc54c0d4",
+          "ed25519_sig": "4mvcWYRKdTEojdT6Uv5YxtW1jaazvfcZKyId2i9FNfjVDHLjQXijEtzqcJnchI2npKW2FYD+PRI8LhbK6/yrCA==",
           "size_bytes": 1291534
         }
       }
@@ -470,9 +470,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-todo-notes-0.2.6-windows-amd64.zip",
-          "sha256": "914ed332e7ecbf3ffcd12276e06792c285bc935a4e5467e26f0073646143016d",
-          "ed25519_sig": "Xpz+hbBtKLufFr6lBVn8yD8EApP9/2LS8kUX6AmGlDuuGhxbWt4pf2alCHpOtQhm/joJyKFe+UpgXkUdauFoAQ==",
-          "size_bytes": 5941260
+          "sha256": "4abbe84cfb8c8e5fd5532f7cb65b80ee7908f4b012f7852399a14220d70a3893",
+          "ed25519_sig": "neF8z72fQ1XDHRqppkrvxpauS5USrlCEmw9HBrhXsa6iu8yEETplynZXrzklGhN7Ect5x7wW6tkNoqVjwzhDDQ==",
+          "size_bytes": 5939724
         }
       }
     },
@@ -496,8 +496,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-weather-0.2.6-windows-amd64.zip",
-          "sha256": "4f7c2c92d90c4436b262b16255702b3443cef83d083d96b71ff323e39c94ee1e",
-          "ed25519_sig": "Ya7wMRGguYQid8Lv0XeAcD6Rblp0qbhB/liN8xkFEARcCd0j/O+SylWwWefzmjGU2O0RHj5qQIZU0TZ6IjjjAA==",
+          "sha256": "68ca4ac6e1a0d448037cfd5da7250eeb7e9965bd63f530959538ec13851155c7",
+          "ed25519_sig": "KwHFweBYX8RaTYjr8dia1GIKkQoVjZUTEORaxGP8hfv4OQ+j7NsP1iI4G5WAkUEo1aY5t58RFH/N8BcgjiExBQ==",
           "size_bytes": 1730917
         }
       }
@@ -522,8 +522,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-wireless-0.2.6-windows-amd64.zip",
-          "sha256": "5bdba94e4bcdfeaf9b75531240005dc776ed22b8951980dd240af0fe479662f5",
-          "ed25519_sig": "Rjq+7VsXzNMOqB+kfq221o1O+U0Sms75M1jWpp1rklN49yqCnmIDdHCQlxwpwiP887LoMV8WjGkIXLa5CgJlDw==",
+          "sha256": "ee74a32cfafa6c168f7f0988e075ebaab43bb8775a1205b8b8b69968a627cdf3",
+          "ed25519_sig": "7W2prlcy6QvBHrvhYvi64bcjHx+ltO8pPrx61oaP13npZ4VCy7THMw/nFVqaIYzeCOwCqZq+UcpXXVIupwl6AA==",
           "size_bytes": 1505127
         }
       }

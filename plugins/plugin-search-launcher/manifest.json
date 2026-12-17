@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_search_launcher.dll",
-      "sha256": "95bc10b1b6b8dcbaaf51bb82a75b0113faed5d07145b662b60e6f9b77d11df66",
-      "ed25519_sig": "Cr2nuIozYc1BUgQJUtiykAzGGHd2irPMKsdSvxujZ4k+hxixMb5aLPT3/BcCJQJL/5fhx8VK85GuNghhUwEPBw=="
+      "sha256": "cf83bd67e3afd650d62a83482868cc8bbec2ec1f845594a27bb76bc52d014fed",
+      "ed25519_sig": "s3V1c0EZoVzJRZd3pvs7Qh1OBqq0G4bTyQrLxtvAQR1//5f6o2RKcdbm/vFfr2qj/ToiwMogsWta6haWt8toCQ=="
     }
   },
   "capabilities": [

@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_dock.dll",
-      "sha256": "404f508384f09be53fe4626d620f1257a664adbcbed325eb252a91d58bdc343b",
-      "ed25519_sig": "A8+oPDxyUwAG4TInOHPMDkltqjybbuIfXk4C34uJryZQu9Fodjscee8TpIJPIZmJebvcD76+mpZa8f955hOtCQ=="
+      "sha256": "b1b424aef59da3d349c018b0dc8facc8628590b497feaa2b6b1835432503d6ff",
+      "ed25519_sig": "3mgGhCgPvVFecI/MSG4Sy2lLNgId/O7Z5JVul/2Lh/9+aQyg84oOs6mtKe1qb+kl4igWY15R8irFyn+dnbwdBw=="
     }
   },
   "capabilities": []

@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_wireless.dll",
-      "sha256": "f2c18b56f69cd2312b4c13ec2e9a2f434ebf4218889fea13206bd59eb320a40a",
-      "ed25519_sig": "slcpmruP3bXuZKpIH47gg40Pl0WD1vfNNh09Tpy3wgXkL552QuIBCA5Azpn65xN/Zb9iuwZCoV8RbSLwnOplCA=="
+      "sha256": "23ba9272c7c2308003f63d09760e313447ca9719b9c0688ea69cd395a35e47c7",
+      "ed25519_sig": "XqKN6I0tiacKtO/yJwwXOV83WnTcHTrhHcCQSYam47pJGfLbWUZgg2CLVqPLK2voO6GZPhIcLpuE3aBtq+4CBg=="
     }
   },
   "capabilities": []
