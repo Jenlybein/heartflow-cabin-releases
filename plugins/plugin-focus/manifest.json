@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "plugin-focus",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "productivity",
+  "name": {
+    "en-US": "Pomodoro Focus",
+    "zh-CN": "番茄专注计时器"
+  },
+  "summary": {
+    "en-US": "Pomodoro focus & rest timer with tabular countdown numerals, Dynamic Island resident chip, Desktop widget, Overlay quick controls, and strict 0-FPS idle budget.",
+    "zh-CN": "采用等宽数字排版的番茄钟专注与休息计时器，支持灵动岛常驻胶囊、桌面组件、快捷指令面板及零空闲帧率调度。"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_focus.dll",
+      "sha256": "5fe6885b5d7233e4b6911d5a368991af64736868024132ce9622a0ae88463428",
+      "ed25519_sig": "VO6eJj0W7ZF6o99CNEM0B/Ne4wc9Jjz0jCOg5TTqBlWyX5l7VZLhGfHn25hRt46F3E5RFjYFTnPjMs9VaDYmCQ=="
+    }
+  },
+  "capabilities": []
+}

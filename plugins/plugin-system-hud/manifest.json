@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "plugin-system-hud",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "system",
+  "name": {
+    "en-US": "Volume & Brightness HUD",
+    "zh-CN": "音量与亮度浮窗"
+  },
+  "summary": {
+    "en-US": "Replaces system volume and brightness OSDs with fluid spring pills",
+    "zh-CN": "接管系统原生音量和屏幕亮度提示，呈现细腻弹簧灵动胶囊"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_system_hud.dll",
+      "sha256": "19a9848828ef8775b07e0612d661cf6a51c9a6ecbc01ffd5d11c0b009e07994f",
+      "ed25519_sig": "/DYadg3amfchg3fXlibhZpKT+Gn9iNSKS96doTthvvEmn9euIGpm1o/JDOELsEYYL2q870JMwVa8oGfUA24nAA=="
+    }
+  },
+  "capabilities": []
+}

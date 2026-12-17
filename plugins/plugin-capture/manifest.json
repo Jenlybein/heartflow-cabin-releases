@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "plugin-capture",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "communication",
+  "name": {
+    "en-US": "Capture & Pinned Canvas",
+    "zh-CN": "截图与贴图画布"
+  },
+  "summary": {
+    "en-US": "Hardware screen capture, scroll stitch, OCR, and floating PinnedCanvas",
+    "zh-CN": "硬件加速截屏、滚动长截图、文字识别 OCR 与置顶悬浮贴图画布"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_capture.dll",
+      "sha256": "da5df65e6c891879c16c44b3075462555edcf0640a23b04fd54ab0c0f63e391e",
+      "ed25519_sig": "SQBoQbJjcaClqN6nlpxphfzsjb9EGrWLMaDLuZPDxBut28EGyw2qyUfK8zSyayqRRaswsWkvAfIbFoCuwyq7Bw=="
+    }
+  },
+  "capabilities": [
+    "island-resident",
+    "desktop-widget",
+    "screen-capture"
+  ]
+}

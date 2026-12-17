@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "plugin-dock",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "desktop",
+  "name": {
+    "en-US": "Desktop Dock",
+    "zh-CN": "桌面停靠栏"
+  },
+  "summary": {
+    "en-US": "Lightweight edge-docked app shelf with fluid magnification and quick groups",
+    "zh-CN": "轻量流光应用停靠栏，支持自定义边缘贴靠、放大动效与快捷分组"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_dock.dll",
+      "sha256": "404f508384f09be53fe4626d620f1257a664adbcbed325eb252a91d58bdc343b",
+      "ed25519_sig": "A8+oPDxyUwAG4TInOHPMDkltqjybbuIfXk4C34uJryZQu9Fodjscee8TpIJPIZmJebvcD76+mpZa8f955hOtCQ=="
+    }
+  },
+  "capabilities": []
+}

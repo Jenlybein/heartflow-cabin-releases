@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "plugin-messenger",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "communication",
+  "name": {
+    "en-US": "Messenger Wake Alerts",
+    "zh-CN": "即时消息唤醒"
+  },
+  "summary": {
+    "en-US": "Aggregates flashing chat windows with fullscreen focus guard and quick jump",
+    "zh-CN": "聚合主流通讯窗口闪烁提醒，支持全屏游戏免打扰与一键直达会话"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_messenger.dll",
+      "sha256": "a10e0b46a56139030b20839fd296251c3eb26fd76efc557b92a16c83051ed643",
+      "ed25519_sig": "0c/9a+1zex6B+S0tExFwi2SR1AOvCUtEe2uGX86rtrqTxifqi8R6j1rZrrDNtYl/bMkH0/Wn8wmP+Ry4P8+JBQ=="
+    }
+  },
+  "capabilities": [
+    "island-page",
+    "desktop-widget",
+    "overlay-command"
+  ]
+}

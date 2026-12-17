@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "plugin-wireless",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "system",
+  "name": {
+    "en-US": "Wireless & Battery",
+    "zh-CN": "蓝牙与外设电量"
+  },
+  "summary": {
+    "en-US": "Bluetooth headset and peripheral connection popups plus low-battery alerts",
+    "zh-CN": "耳机、键鼠等蓝牙外设连接弹窗与低电量提前提醒"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_wireless.dll",
+      "sha256": "f2c18b56f69cd2312b4c13ec2e9a2f434ebf4218889fea13206bd59eb320a40a",
+      "ed25519_sig": "slcpmruP3bXuZKpIH47gg40Pl0WD1vfNNh09Tpy3wgXkL552QuIBCA5Azpn65xN/Zb9iuwZCoV8RbSLwnOplCA=="
+    }
+  },
+  "capabilities": []
+}

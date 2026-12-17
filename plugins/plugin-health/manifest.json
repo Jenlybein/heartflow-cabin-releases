@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "plugin-health",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "productivity",
+  "name": {
+    "en-US": "Hydration & Health",
+    "zh-CN": "饮水与健康提醒"
+  },
+  "summary": {
+    "en-US": "Hydration tracker and sedentary posture reminder with undoable drink logging, active hours, lunch Do-Not-Disturb, and daily rollover.",
+    "zh-CN": "集成每日饮水记录、可撤销打卡、久坐起身提醒、活跃时段与午休免打扰的健康助手插件。"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_health.dll",
+      "sha256": "94488eb4da78544d3165239119471ebddf87144c581644c88276a403c131180e",
+      "ed25519_sig": "N0sCA8i5Hk1vnildTJiNogtZJU3rrp1KDbR+Xf7syH1sKuVH7GiNPeBNkuTW6Hfgl7yASX6/pTSdpWnSfAzLDQ=="
+    }
+  },
+  "capabilities": []
+}

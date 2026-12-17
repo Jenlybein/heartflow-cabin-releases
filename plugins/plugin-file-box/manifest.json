@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "plugin-file-box",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "productivity",
+  "name": {
+    "en-US": "File Box & Shelf",
+    "zh-CN": "文件暂存盒"
+  },
+  "summary": {
+    "en-US": "Multi-surface File Box, Island File Shelf, virtual category stacks, isolated thumbnails, and bidirectional OLE drag-and-drop.",
+    "zh-CN": "跨灵动岛、桌面与浮层的多实例文件暂存盒，支持虚拟分类堆叠、隔离缩略图与双向 OLE 拖拽。"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_file_box.dll",
+      "sha256": "e7aaa4491eac9d4fb74f9a8c5966f8066d5cd88fb49e5eaf879be077199c26d6",
+      "ed25519_sig": "JjKeACOHpaU92gP8hRcG0YRmyYtfUSfZpcg4lnDfcMHRLrJex6c3Fm1mj30eEmxP9R3Fb2MjWfDZ9i9sZzZECg=="
+    }
+  },
+  "capabilities": [
+    "fs-watch",
+    "file-box",
+    "desktop-widget",
+    "search-provider",
+    "drop-handler"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "plugin-calendar",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "productivity",
+  "name": {
+    "en-US": "Calendar, Lunar & Clock",
+    "zh-CN": "日历与日程提醒"
+  },
+  "summary": {
+    "en-US": "Unified Gregorian & Chinese Lunar calendar, 24 Solar Terms, multi-face desktop clocks, read-only remote sync, and advance meeting reminders.",
+    "zh-CN": "集公历与农历、二十四节气、多表盘桌面时钟、只读远程日程同步与会前提醒于一体的 Heartflow Cabin 原生插件。"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_calendar.dll",
+      "sha256": "343412737e174738727c35c5ae9bd0d696ddfc564a1c2c9d538485f9f6870705",
+      "ed25519_sig": "1qdoweaG5fboNc2gWs6abW/XT0qaYp1yYOXmWVwEYqNWi21nrnsP13t373RW1kLaVQ5l6XF//ktc6lZRJLoVBg=="
+    }
+  },
+  "capabilities": [
+    "calendar.read",
+    "calendar.reminders",
+    "network.sync"
+  ]
+}

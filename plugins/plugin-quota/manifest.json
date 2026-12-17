@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "plugin-quota",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "system",
+  "name": {
+    "en-US": "AI Quota Monitor",
+    "zh-CN": "AI 额度监控"
+  },
+  "summary": {
+    "en-US": "Tracks model token usage and budget thresholds with proactive alerts",
+    "zh-CN": "追踪各模型接口令牌消耗与预算阈值，超限前主动温和预警"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_quota.dll",
+      "sha256": "11b9117436ca22c1d44b7569ea51a985096bb2582c7c0502150c6d98acfe8150",
+      "ed25519_sig": "7StTfiXHOiZwsaSfuo6pbOHQ+ZUHx8jOTb+exzbTCFETWW/dg+67X8OPebM3rl1A7fYuIuJDdjbW1B5lf3BABA=="
+    }
+  },
+  "capabilities": [
+    "island-page",
+    "desktop-widget",
+    "codex-live"
+  ]
+}

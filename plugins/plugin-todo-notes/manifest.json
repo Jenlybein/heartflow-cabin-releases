@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "plugin-todo-notes",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "productivity",
+  "name": {
+    "en-US": "Todo & Markdown Notes",
+    "zh-CN": "待办与双链笔记"
+  },
+  "summary": {
+    "en-US": "Lightweight tasks and offline bidirectional Markdown vault with math & diagrams",
+    "zh-CN": "轻量待办清单与离线 Markdown 双链笔记库，支持公式和流程图预览"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_todo_notes.dll",
+      "sha256": "182aa9917f434dd8295ed713d15bc3b6b7b69ffa5c5da0f2aae387adce97b6f9",
+      "ed25519_sig": "pDAprcJjdqtwo8cQ3U07iFMenY0J+PjJrB6DXgXwQEJMzAYyxHSGoiDjUoWKQUj6bxPRArvK0Q+kxHzvs0cvCw=="
+    }
+  },
+  "capabilities": [
+    "notes",
+    "todos"
+  ]
+}

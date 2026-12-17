@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "plugin-desktop-organizer",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "desktop",
+  "name": {
+    "en-US": "Desktop File Organizer",
+    "zh-CN": "桌面文件整理"
+  },
+  "summary": {
+    "en-US": "Rule-based desktop file grouping into clean collapsible desktop fences",
+    "zh-CN": "按规则自动归类桌面散落文件，收纳为清爽可折叠的桌面格区"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_desktop_organizer.dll",
+      "sha256": "8258f558cd82c707a408b21067964e9d610e1529945c679af38fa69825529bd2",
+      "ed25519_sig": "m4onMcZFn1QWpmrr6J+HoW0gJlJoQtvic7quPdJweMwQOkCtv8YVILUQUXXz5lPhUk9Zq8Zqbf1NzXVgeu+RAg=="
+    }
+  },
+  "capabilities": []
+}

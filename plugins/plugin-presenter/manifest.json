@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "plugin-presenter",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "communication",
+  "name": {
+    "en-US": "Presenter & Recorder",
+    "zh-CN": "演示标注与录屏"
+  },
+  "summary": {
+    "en-US": "Interactive screen zoom, freehand annotation, and isolated hardware recording",
+    "zh-CN": "全屏实时缩放放大、屏幕画笔白板标注与独立沙箱硬件录屏"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_presenter.dll",
+      "sha256": "c84b7f78e06013d790d0f7ce1ee64ae16aefc0bc6be6678fa33d0c89384d4626",
+      "ed25519_sig": "gRFFzyN5heKvDNtgYuUxSNWF1w8K8uqpfH0Muh29WBwscLW53fnOibD7yF2yaa7faBLem9s33K8TqZK4rcjIDg=="
+    }
+  },
+  "capabilities": [
+    "island-page",
+    "desktop-widget",
+    "live-zoom"
+  ]
+}

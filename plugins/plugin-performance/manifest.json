@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "plugin-performance",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "system",
+  "name": {
+    "en-US": "Hardware Telemetry",
+    "zh-CN": "硬件性能监控"
+  },
+  "summary": {
+    "en-US": "Low-overhead CPU, memory, GPU, and disk telemetry meters on demand",
+    "zh-CN": "低开销采集 CPU、内存、显卡与磁盘负载，按需展示精简仪表"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_performance.dll",
+      "sha256": "34a6bb32a05d8379d8614f97caef027fe4e751c8e117e2299d0d91d7f0fc947f",
+      "ed25519_sig": "O1k1X4xhsjreAv2BW3NOQvim4bW7hRRQFpuFiHFkZ61fHhdqt7nNhZ1lg8X5kdVh5pFozsvRWc3xJfYr6ri7Aw=="
+    }
+  },
+  "capabilities": []
+}

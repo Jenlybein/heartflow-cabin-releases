@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "plugin-search-launcher",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "productivity",
+  "name": {
+    "en-US": "Quick Search & Launcher",
+    "zh-CN": "极速搜索启动器"
+  },
+  "summary": {
+    "en-US": "Instant unified search across apps, files, commands, notes, and clipboard",
+    "zh-CN": "毫秒级聚合检索本地应用、文件、命令、笔记与剪贴板历史"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_search_launcher.dll",
+      "sha256": "95bc10b1b6b8dcbaaf51bb82a75b0113faed5d07145b662b60e6f9b77d11df66",
+      "ed25519_sig": "Cr2nuIozYc1BUgQJUtiykAzGGHd2irPMKsdSvxujZ4k+hxixMb5aLPT3/BcCJQJL/5fhx8VK85GuNghhUwEPBw=="
+    }
+  },
+  "capabilities": [
+    "search",
+    "hotkey"
+  ]
+}

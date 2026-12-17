@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "plugin-selection",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "productivity",
+  "name": {
+    "en-US": "Selection Action Bar",
+    "zh-CN": "划词快捷工具条"
+  },
+  "summary": {
+    "en-US": "Two-stage contextual toolbar near highlighted text for translate, summarize & save",
+    "zh-CN": "选中任意文本时浮现轻量上下文工具条，一键翻译、总结或收藏"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_selection.dll",
+      "sha256": "c685c2ca497bd4a97ee9b070a897dbb7baf8af300f43dd2a7093206df91225a7",
+      "ed25519_sig": "AoDw88xTkIzRwZGxKjE6GNy//Hg6Fzu4vbX9HO5MKldlsuFA/ntv+hYpmqhZ0TCm/AI1Z88t6MW4iP6Bt4olBQ=="
+    }
+  },
+  "capabilities": [
+    "selection",
+    "input-hook"
+  ]
+}

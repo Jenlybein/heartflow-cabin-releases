@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "plugin-weather",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "productivity",
+  "name": {
+    "en-US": "Weather",
+    "zh-CN": "实时天气与预警"
+  },
+  "summary": {
+    "en-US": "Open-Meteo real-time weather, 12-hour & 7-day forecasts, 450 ms solar arc, and multi-surface widgets.",
+    "zh-CN": "基于 Open-Meteo 的实时天气、12 小时逐时与 7 日预报、450 ms 太阳弧线及多端联动组件。"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_weather.dll",
+      "sha256": "3c645bc0b3801a9bfde2d60e2dcc53cb28d1b9db73205df50baf52a6bab2b05c",
+      "ed25519_sig": "4X6RxjVhEQpROc0rjW5T5wlky29JNt+5V9cBdVhxL2zGwIki6Q7xr5VV+Di/s8q/2jFi/0fNyn+HkK7UTjqsAA=="
+    }
+  },
+  "capabilities": [
+    "network",
+    "island-card-paint"
+  ]
+}

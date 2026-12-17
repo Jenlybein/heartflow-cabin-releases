@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "plugin-music",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "productivity",
+  "name": {
+    "en-US": "Music & Lyrics",
+    "zh-CN": "音乐与同步歌词"
+  },
+  "summary": {
+    "en-US": "Unified system media session, split-view synced lyrics, Island ticker lyrics, and vertical volume popover across Island, Desktop, and Overlay.",
+    "zh-CN": "统一系统媒体会话、分栏同步歌词、岛上歌词与垂直音量浮层的三端音乐控制中心。"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_music.dll",
+      "sha256": "159f78fe4c8fd4603b24e97a037eb83dd57b015fdc79f77e399410dd43c48fac",
+      "ed25519_sig": "WKsQA5fz2QxqVxTuVj6R0FG6sUDIWVQMwck7h8AZy3r3i8KeFA/UFbpwXdoK4oqgM3ByM8TsfiOUVXRIUQ/4Bg=="
+    }
+  },
+  "capabilities": [
+    "network",
+    "media-session",
+    "artwork-pool",
+    "island-card-paint"
+  ]
+}

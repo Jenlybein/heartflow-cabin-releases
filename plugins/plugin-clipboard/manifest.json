@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "plugin-clipboard",
+  "version": "0.2.6",
+  "abi_version": 1,
+  "min_cabin_version": "0.2.6",
+  "category": "productivity",
+  "name": {
+    "en-US": "Clipboard & LAN Sync",
+    "zh-CN": "剪贴板与局域网同步"
+  },
+  "summary": {
+    "en-US": "Full-text clipboard history, clip groups, privacy rules, and encrypted LAN sync",
+    "zh-CN": "全文检索剪贴历史、分组片段连贴、隐私过滤与局域网加密互传"
+  },
+  "library": {
+    "windows-amd64": {
+      "file": "plugin_clipboard.dll",
+      "sha256": "54c0836136e0cf25ffbbcaef5a51cdf7da6a62e01ddfa9b97b7e8e609d18624d",
+      "ed25519_sig": "eisqOPMYIOqV8nvjESQqCbqPX2xva4+9LL8khlkojLM3JTlbGKBa6hHmZKQDWkxTP1UxZtGY6gGURtQVI0tFBA=="
+    }
+  },
+  "capabilities": [
+    "clipboard",
+    "hotkey",
+    "lan-sync"
+  ]
+}
