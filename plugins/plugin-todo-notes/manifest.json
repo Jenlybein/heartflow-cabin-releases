@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_todo_notes.dll",
-      "sha256": "cc9a3413edc2dece64c195da10e8e9b628c64fb9123fa9f19dacd3346100d0cb",
-      "ed25519_sig": "SYIMaOcIAWPPhKjlGzSyiln+zkRluog8/YWjGkt44L/90jNdZHh+LepoI3ZdPoKdWWu3KxNoVKfdRrQTy7O1BA=="
+      "sha256": "8ea7cba8d0d1484daa004ced651f834280332245c87cf305c1c794079c6ed62e",
+      "ed25519_sig": "Wk4YT88QpyNydgZXv41TphGtCXDLP+0ILdWeFkOpzxNws7yMqs5sBBD48KjlzgeWBq1yXDbENJLg5Wxl0DRKAQ=="
     }
   },
   "capabilities": [

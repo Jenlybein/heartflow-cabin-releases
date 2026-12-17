@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_focus.dll",
-      "sha256": "11aba142d2d30d714e1243ffa7dadee0ba806e73fdaa1cf5a330145d86676a14",
-      "ed25519_sig": "YJMYJGt+IZiZptZqwDffrRjFpp7TljKaHPMEpo+vAdSXe5ocs7Rfm6PTzD06RdhRLhXVhnxbIcqj/akVyzDdDg=="
+      "sha256": "324b78fed3f7b5dc01f4feb2849b8078c6cc5471e24ffeed5138cb61a894f4dd",
+      "ed25519_sig": "9noRVcnwAv3H6woe2mvaGJZpELTXF0f/qmOYcuHsyKf9c3j90RHTjPNOfFu0njFDtqJNYunKg5liwVOKsMkYDw=="
     }
   },
   "capabilities": []

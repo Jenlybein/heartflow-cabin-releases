@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_presenter.dll",
-      "sha256": "10a9352fb0bf35713a6318617e00de895e41670bf0ed0fb9a1f873c1921db95d",
-      "ed25519_sig": "kZiQLtnL4v7wCRjxg8JeNn4n3lY8rFlHR06ydyZgEIoBqKY26Hl/a4COMIzJ+1klukLjEbkhxwvkOdirs0+ABA=="
+      "sha256": "387cd2cc54595042301724e9ffa39a8896ef1906dc637759b63b19f11244b8ad",
+      "ed25519_sig": "rvZuYaPWskYCPkdnxBh3/OGF5rRUftRSwVtLKxf+2T5Unsm+ZMzCphU/6z5Ec9+Fbr1dqmgml6vsWlrmNY2DCQ=="
     }
   },
   "capabilities": [

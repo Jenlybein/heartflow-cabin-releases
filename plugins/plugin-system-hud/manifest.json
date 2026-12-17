@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_system_hud.dll",
-      "sha256": "120a92cd10602aef371f6072aa0e29926bf8f3c75a892d6fd114ca0d06927ead",
-      "ed25519_sig": "b5U4z728FNPWuLBkiG4jfb0WyQwjHlHe0GlaeqZiFLp4RlfVBN5qZ2iJhoX9ffBZmlUvl8iJQMCxgQxzpQQ9BQ=="
+      "sha256": "1e73885f161863a255565af0b68c24120e948142fdad068ab510a3704379d57d",
+      "ed25519_sig": "Qsg5NK7ULweZFE3k2uzlJ4h6Sd4rCg6dWayV1RscSbQa2oJR8BLPLaSIUOvpQBS5sHobbcjAFnRcmyzlruCHCA=="
     }
   },
   "capabilities": []

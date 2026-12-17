@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_clipboard.dll",
-      "sha256": "a094f4ef645c82153e4b19354d7309cbd4057384f267deadde2ab858175bfcbc",
-      "ed25519_sig": "a/WIUAWb16D3htTKKrYcVAEa8lWLzTt0ArgY9cETGkzHLzX6YIzlyVt4n/8oxBtvGGEYTccbOMBRBgHri2sTBA=="
+      "sha256": "4943ae841fba31b0fbfdae5b26fe8cdc7ac559924958d6e5a0847b688231784d",
+      "ed25519_sig": "A7avWIQuAisAWGMJ1Ncz5/B0wMp9K1mVMkO1IlJq++0vLJistxsk4+8pR+rvzE0X4n9uWQAl4btZpYDn+o7XCA=="
     }
   },
   "capabilities": [

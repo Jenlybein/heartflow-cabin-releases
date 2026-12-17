@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_desktop_organizer.dll",
-      "sha256": "f299d43df964c61b5c224baa24745d292d622b114a0b231457cd9d85c708d4a4",
-      "ed25519_sig": "Ipd4DrwFHlLRzy8ocID9ALY5CCyYW1o6kZ4DSwxF0W1DygBgFPSK/YnhxULNjOV7wFUW14FUTtf1JVT9+DjmCg=="
+      "sha256": "a7d48fb1b59b944f6d9bbd927fe45e2846f11d93306ffe1e42024b213ac0f0a9",
+      "ed25519_sig": "s1DjNUuxpSFs/kkHhD7nQ+XjRqnXYhL2g51hTQcSCXheWnjuJN8cbVn3xiE3l8PrjWIP+QTjM2YbXemP1i8RCA=="
     }
   },
   "capabilities": []

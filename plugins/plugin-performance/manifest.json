@@ -6,19 +6,21 @@
   "min_cabin_version": "0.2.6",
   "category": "system",
   "name": {
-    "en-US": "Hardware Telemetry",
-    "zh-CN": "硬件性能监控"
+    "en-US": "System Performance",
+    "zh-CN": "系统性能监控"
   },
   "summary": {
-    "en-US": "Low-overhead CPU, memory, GPU, and disk telemetry meters on demand",
-    "zh-CN": "低开销采集 CPU、内存、显卡与磁盘负载，按需展示精简仪表"
+    "en-US": "Real-time CPU, GPU, memory, disk, network, and top process monitor with overview, 5 detail views, and customizable pill styles",
+    "zh-CN": "实时监控 CPU、显卡、内存、磁盘、网络与进程占用，支持总览与五大详情页及多样式胶囊显示"
   },
   "library": {
     "windows-amd64": {
       "file": "plugin_performance.dll",
-      "sha256": "3c617fe31357c55a47755efcf70d6357f0908a429ed1a5a63ad0cc0ab9635258",
-      "ed25519_sig": "+q16NMZUUwH77FGTIxEXzzAIJ2gYiV6IpLnyOJpxgHEG6dOEJ/mcmUgSDl/YZobnEe2BB5slqqERvwWdokAoAQ=="
+      "sha256": "b0777b31280e535171bf8039dde503c4dfc56f3a2fbe566f197124073a353fa9",
+      "ed25519_sig": "wWhLvn0BCnmkh8QM/QpP39M9pOHv5br7ESMYkNY+sJZwIhzVzIm0Dj7Oh5zKk7UWtx/DJf0fhC0EEhCGWbk/CQ=="
     }
   },
-  "capabilities": []
+  "capabilities": [
+    "island-card-paint"
+  ]
 }

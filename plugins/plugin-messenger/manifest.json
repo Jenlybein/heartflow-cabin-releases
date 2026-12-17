@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_messenger.dll",
-      "sha256": "5a8d618b0e2f3a3d577f4785a11e920abf7773a12fcbe4af43bc79f555408201",
-      "ed25519_sig": "UpLH0rboY+ESKDvDOzalAvPs8uJxULcXRqWttTG8ApkzCZ8hzVRrMJcr8wjvaz4sM7aRAKNTRzvMtE3RU2HdCw=="
+      "sha256": "7ca9012eedc36959534962182712c9c8f1e11572569dbcf38a2b93d8c558f33a",
+      "ed25519_sig": "To+H+EXK3npujiXO5EIJ7otT+DNgj8lLH6zsFVX5l5RGDHFXNp7B3xlHLpgrJn4JrWvr+g46OJLqmWG8vYNTAg=="
     }
   },
   "capabilities": [
