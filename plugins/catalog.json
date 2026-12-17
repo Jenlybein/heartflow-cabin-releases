@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T14:15:31Z",
+  "generated_at": "2026-12-17T14:40:04Z",
   "categories": [
     "productivity",
     "desktop",
@@ -28,9 +28,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-calendar-0.2.6-windows-amd64.zip",
-          "sha256": "b545e54107e4db45ea2e63dfc4673e526d5110c66dab7b36e2a577b83e22693e",
-          "ed25519_sig": "//CfOpsVdcreS0lDw3xe7H7dyavywqxrJG/qdMPZiNfekK+x/uHdLM17NXZnywLgxW5OvvsI2S4bPtRhVd5pCQ==",
-          "size_bytes": 1979773
+          "sha256": "19a302e4f3a5210ec049394b8b8d240f0e3b7a27a410c4275f6c6d4f25654a66",
+          "ed25519_sig": "7rVFHWHz4D5MRKSvjM7nJczBbAOUpRVnJb30srnsyrw6UMyLAOeJDAheCrMRasj8rEBFU9mrsZ20Rma5PN7lBQ==",
+          "size_bytes": 1981821
         }
       }
     },
@@ -184,9 +184,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-focus-0.2.6-windows-amd64.zip",
-          "sha256": "2c25965006fec75bcbf62598fe18bc360e375e664e63e829847fd42080e070e9",
-          "ed25519_sig": "y8Bu3cRjSKbt8WoXzazSieGsdtNh5EfoBPvI6Y5AgiNVagWW7uK9dv+lDAYsyB2SMBWO0+7URFzZxWA3x9SPBQ==",
-          "size_bytes": 468131
+          "sha256": "e8906da8631552c33192b82c755cd3252e93f5a80bc354521195fb5d233a61c2",
+          "ed25519_sig": "QZRas4mJ7AfDJORkwpgtHpEHxKxkV4jwsy4p3H5QOiznibaqlLw/7yD/f2+cJXfW7166V03ToiP5Oe4O7+3vCQ==",
+          "size_bytes": 520355
         }
       }
     },
@@ -210,9 +210,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-health-0.2.6-windows-amd64.zip",
-          "sha256": "7aad2223b16331284a135168455bb9c5f6e7d5a134ff981d80edfa7d25051e39",
-          "ed25519_sig": "qwLgAlyKCA3ddfrvxiq23/slZXMyofBZG2YBAYFol7Kar9MOrZRo8tTZ1ztaqrfKxOrp4I3zAkX22bWnnHtEBg==",
-          "size_bytes": 571050
+          "sha256": "3d64a966f1f53bcbe612e62fe70c65bfcc07ee88dee6dfdcf5bd7a64bb985027",
+          "ed25519_sig": "SCA92LOrYsq4VBdjpQ/8glMQjtXjr8lxzJWtjYvK1ynO2dJv/K2uM64ZBHc1YesQIvo3vSEjG9geIRvti8FbDg==",
+          "size_bytes": 726186
         }
       }
     },
