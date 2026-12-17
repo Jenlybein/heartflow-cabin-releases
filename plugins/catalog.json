@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:37:29Z",
+  "generated_at": "2026-12-17T18:49:14Z",
   "categories": [
     "productivity",
     "desktop",
@@ -184,9 +184,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-focus-0.2.6-windows-amd64.zip",
-          "sha256": "fb0626ff784ec1e35762555e4f7348d96b01b09e6ab9f5269911d37f7f2686dc",
-          "ed25519_sig": "8uvbFxcrZ9Qj3+8w8p+4rtHsTVfWTCl8dM99k1MHvDT71ZP2aMQRzLbOvy2oQ1OTmNoXSBLoSlc1sY4QPWrtAA==",
-          "size_bytes": 543395
+          "sha256": "2c5611ac533da21cb1476b730da78bd6922fc38e59cff5e6782f9affec1889aa",
+          "ed25519_sig": "aB/j4p/vsET1TehivjKqNzetJJCO6fPSK4wfRDII+h2k0T/8IyVk6K87s8bwCaVBu7o9Z/QS4g0q/0S/lzitCA==",
+          "size_bytes": 543907
         }
       }
     },
