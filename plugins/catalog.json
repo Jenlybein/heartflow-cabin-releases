@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T13:46:57Z",
+  "generated_at": "2026-12-17T14:15:31Z",
   "categories": [
     "productivity",
     "desktop",
@@ -28,9 +28,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-calendar-0.2.6-windows-amd64.zip",
-          "sha256": "17de8b5a5b6366478eb384b548c26bc72a55d21b3021846a8282fa72bd9149ec",
-          "ed25519_sig": "vb7/Lqr1JzP1rDi/LJjgbJSpLl/m4xqSK91J+wgsE9EYgaXGQRIUSCBMqtae262GqRl6kY3auXYQm+0Y9ktpBw==",
-          "size_bytes": 1950077
+          "sha256": "b545e54107e4db45ea2e63dfc4673e526d5110c66dab7b36e2a577b83e22693e",
+          "ed25519_sig": "//CfOpsVdcreS0lDw3xe7H7dyavywqxrJG/qdMPZiNfekK+x/uHdLM17NXZnywLgxW5OvvsI2S4bPtRhVd5pCQ==",
+          "size_bytes": 1979773
         }
       }
     },
@@ -496,9 +496,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-weather-0.2.6-windows-amd64.zip",
-          "sha256": "7452645f4c912dce7a62e51f6cfe1934d3c6b1548500aa89e5800b3acfec004c",
-          "ed25519_sig": "1yeO6TeWu4mhxvIUYVSQBR4hTlxItj79OQl806X7KduPUm5CgXX5IgDNUA9MSGn9vAaspbZB76ll+Lr9nQIQBw==",
-          "size_bytes": 1723749
+          "sha256": "4f7c2c92d90c4436b262b16255702b3443cef83d083d96b71ff323e39c94ee1e",
+          "ed25519_sig": "Ya7wMRGguYQid8Lv0XeAcD6Rblp0qbhB/liN8xkFEARcCd0j/O+SylWwWefzmjGU2O0RHj5qQIZU0TZ6IjjjAA==",
+          "size_bytes": 1730917
         }
       }
     },
