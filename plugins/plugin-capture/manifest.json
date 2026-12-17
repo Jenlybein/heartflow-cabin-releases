@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_capture.dll",
-      "sha256": "da5df65e6c891879c16c44b3075462555edcf0640a23b04fd54ab0c0f63e391e",
-      "ed25519_sig": "SQBoQbJjcaClqN6nlpxphfzsjb9EGrWLMaDLuZPDxBut28EGyw2qyUfK8zSyayqRRaswsWkvAfIbFoCuwyq7Bw=="
+      "sha256": "44aeef972ba8e54ec4d52ba7e23105d01f635750c3fbbc99be4f1968314cc8cd",
+      "ed25519_sig": "1tAqdjGGzcjJq2RfdRUbqHjuWfk//5Ou+xQp+YWrhNXI1MMUoecB+nfXhlo64tYnxpKkhF2e52g9cY888Z53AA=="
     }
   },
   "capabilities": [

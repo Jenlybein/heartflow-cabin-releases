@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T14:40:04Z",
+  "generated_at": "2026-12-17T15:02:12Z",
   "categories": [
     "productivity",
     "desktop",
@@ -28,8 +28,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-calendar-0.2.6-windows-amd64.zip",
-          "sha256": "19a302e4f3a5210ec049394b8b8d240f0e3b7a27a410c4275f6c6d4f25654a66",
-          "ed25519_sig": "7rVFHWHz4D5MRKSvjM7nJczBbAOUpRVnJb30srnsyrw6UMyLAOeJDAheCrMRasj8rEBFU9mrsZ20Rma5PN7lBQ==",
+          "sha256": "30dec945ce279e304a6da6a2405f59da9ea716607b17f6bf90b2f1ed36b952d3",
+          "ed25519_sig": "3n/LaHnj3PAyMGERbaLZ8Dm+b/gTDypmZ5nn21qnax0nrpxVmS44w6my/cyt4T7Eif9AXc1TeUZrWwbegDHmAA==",
           "size_bytes": 1981821
         }
       }
@@ -54,8 +54,8 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-capture-0.2.6-windows-amd64.zip",
-          "sha256": "7c93e0fe75117f74240f9e6be15e64f6236dbb36b32faeeb836a590f44e821b4",
-          "ed25519_sig": "IB14HBC/eGAmXQFg427qGP+D4IohDhOYUdBkZU/AW02iKGU9Sl5xFQAoPqgxS/xvga7++ekOC1wctQBLAjGEBw==",
+          "sha256": "ad7972eb7807ac0f7e237f7dcd9cc2eb408c0538375242ebc23f9a62185ba197",
+          "ed25519_sig": "mBuBnK3OUuL5r5HOwujd4NPmSHVO5qMcduhImpkQPCMJM/sRMmcRfUogvztXC+I/yjHtWY4WMjKDXXaBLh7NCw==",
           "size_bytes": 3738561
         }
       }
@@ -184,9 +184,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-focus-0.2.6-windows-amd64.zip",
-          "sha256": "e8906da8631552c33192b82c755cd3252e93f5a80bc354521195fb5d233a61c2",
-          "ed25519_sig": "QZRas4mJ7AfDJORkwpgtHpEHxKxkV4jwsy4p3H5QOiznibaqlLw/7yD/f2+cJXfW7166V03ToiP5Oe4O7+3vCQ==",
-          "size_bytes": 520355
+          "sha256": "ca0ca66a9e9ce857a302871e53cec50f2483b28068566a50286af1e3c0f135f9",
+          "ed25519_sig": "uw5uliXgHe/1FNlmTnCJ1AIoom+RY4gFZUUtt7ibTCnU5+/2wf2kq3TIIXg9MNXLvCTvOdhhzGauOzAb0SEzAg==",
+          "size_bytes": 490147
         }
       }
     },
@@ -210,9 +210,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-health-0.2.6-windows-amd64.zip",
-          "sha256": "3d64a966f1f53bcbe612e62fe70c65bfcc07ee88dee6dfdcf5bd7a64bb985027",
-          "ed25519_sig": "SCA92LOrYsq4VBdjpQ/8glMQjtXjr8lxzJWtjYvK1ynO2dJv/K2uM64ZBHc1YesQIvo3vSEjG9geIRvti8FbDg==",
-          "size_bytes": 726186
+          "sha256": "ff0104c8f928191025c94abc141b64e4d0b2f7d70a3870d5ab9fb9cc1335522a",
+          "ed25519_sig": "xUFBPvUkJy3KUtF5GYk7vUYFUrACAYFYMR7q9AquQtsddi5Gt55Mk2Nnh6No7S+uMN4ESZw5rRkyMq788GG5Dw==",
+          "size_bytes": 659114
         }
       }
     },
@@ -288,9 +288,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-music-0.2.6-windows-amd64.zip",
-          "sha256": "5a8b9bfc260d2b83d14f3c8b77a6e819e45d1f4b5cd8cf12b408dd022edddaf3",
-          "ed25519_sig": "xvxM8YUOfiXcNzz7LixrHLDKBTzdv5n4DNbzT8nodY6Qz3pzGJQoGfdp3slQRR6YZVJv9yYwSsKQQ+jjv5e5Cg==",
-          "size_bytes": 1355967
+          "sha256": "b3d92714a214fd39d5c55092026ffef41c2bb7cd52b3fdfa60db1cbee75b0e19",
+          "ed25519_sig": "eoxyjdAOfR544g6Hc96CDoQPcic6LaPTkLSs9F0qKf172nF2iZsfew0s2GoNep3ohj1MlqFRJSu+Ett/v9rmBA==",
+          "size_bytes": 1358015
         }
       }
     },
@@ -418,9 +418,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-selection-0.2.6-windows-amd64.zip",
-          "sha256": "1cb4ad1a8283d764772e4b6e1fd308c62009b218601b883238e4d9d924bbbc7f",
-          "ed25519_sig": "wrGFxrJ/lWlMIMv2sXoCvAARY+Zy5tkREdSYHEPe3faazbFePbF68Gp7ynK4RSIJDw/OBmJB1Itpk1DpIkyTDQ==",
-          "size_bytes": 4639240
+          "sha256": "87f619cc9ba3d0d227f35260f3c41a530aaccdd54f726e34dc5480ac4e91f08a",
+          "ed25519_sig": "IalvVy0UwBqQa+soaNEeqOMoiM+MtPy08mIh/gD5Q7zjTpv4UcmhxTeL3ClGIz8nOU093G+4Joza5LtnBNHhDQ==",
+          "size_bytes": 4639752
         }
       }
     },
@@ -458,21 +458,21 @@
       "category": "productivity",
       "default_bundled": false,
       "name": {
-        "en-US": "Todo & Markdown Notes",
-        "zh-CN": "待办与双链笔记"
+        "en-US": "Todo List",
+        "zh-CN": "待办清单"
       },
       "summary": {
-        "en-US": "Lightweight tasks and offline bidirectional Markdown vault with math & diagrams",
-        "zh-CN": "轻量待办清单与离线 Markdown 双链笔记库，支持公式和流程图预览"
+        "en-US": "Lightweight task list with natural-language due parsing and overdue reminders",
+        "zh-CN": "轻量待办任务管理、自然语言截止时间解析与逾期顺延提醒"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-todo-notes/README.md",
       "updated_at": "2026-12-17",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-todo-notes-0.2.6-windows-amd64.zip",
-          "sha256": "809c6a4aa4a2e9db6f84dc30be6aec3f90ffbd21fbbf4d5e104148631f186af0",
-          "ed25519_sig": "koWOYBAK7LBapse+fKvt5bYFJDUbw18Qv3fB4CUvWmA+NfnTSLcnc8609a0nSqLD2pS9Gihe69nTuxB7VYNRBg==",
-          "size_bytes": 5923347
+          "sha256": "914ed332e7ecbf3ffcd12276e06792c285bc935a4e5467e26f0073646143016d",
+          "ed25519_sig": "Xpz+hbBtKLufFr6lBVn8yD8EApP9/2LS8kUX6AmGlDuuGhxbWt4pf2alCHpOtQhm/joJyKFe+UpgXkUdauFoAQ==",
+          "size_bytes": 5941260
         }
       }
     },
