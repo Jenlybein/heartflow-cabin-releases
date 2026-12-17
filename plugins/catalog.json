@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T17:05:06Z",
+  "generated_at": "2026-12-17T17:26:52Z",
   "categories": [
     "productivity",
     "desktop",
@@ -28,9 +28,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-calendar-0.2.6-windows-amd64.zip",
-          "sha256": "8205c3230da12192c50a27937b258f55c046acec8e892f659b2efdd09e8e655c",
-          "ed25519_sig": "J6/DV9T8mjRp8SQYaArmL/ugP6/K6KLVmH55Q9b1I/Xyc97rlgstZ7MnWZk2XJuut7e1p4xDywK6mN1E1lTUCg==",
-          "size_bytes": 1981821
+          "sha256": "1fe2992d1f5911dc8469f4ea220ded942fd504321a6809d477c808d6d8148eea",
+          "ed25519_sig": "tNyHkSOT+aU8v8un5GWUv4lY4DpPBoPLf3jFGD/BZzI+xFBFg80VDEZGoSGu/GotQLAqOxKP9h18W8NAwp0jCg==",
+          "size_bytes": 2102141
         }
       }
     },
@@ -210,9 +210,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-health-0.2.6-windows-amd64.zip",
-          "sha256": "4ac03867916b2a0183ae68dc03ec021467e313a39e44ee2f3b7d684c43104666",
-          "ed25519_sig": "ZRq5Ae9fsXPZgM4K85sFKcSEXlRZKOCufVifkP4IF42n9vzuzWPltoNmosFiPymNZtbtXifj3CItGAlkCdgOCw==",
-          "size_bytes": 690346
+          "sha256": "c5274b3572fd2a536ab35262743cbba02477bc03972b8aef3ffbb5864d9618d1",
+          "ed25519_sig": "PMtIscu+dPz7B+EWTXm1UxGSxY49D4IBSeYJlE/5ybxR+xkbC/vu9EgzqbY1KLtdZ/CO/SRhelpS1mIMQcjvCw==",
+          "size_bytes": 715434
         }
       }
     },
