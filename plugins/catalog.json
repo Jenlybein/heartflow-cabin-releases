@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:25:26Z",
+  "generated_at": "2026-12-17T18:37:29Z",
   "categories": [
     "productivity",
     "desktop",
@@ -184,9 +184,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-focus-0.2.6-windows-amd64.zip",
-          "sha256": "6e2ed9abd386dc2292a7ea8922a916586fbe11e245cf81e3b0ef0f756459a76f",
-          "ed25519_sig": "j7NiLIjROMER+V6yMkMdvi/3m64Bci/UhnvIe9R57YZA9uFQVBZUkXmezHIIaXyzhkk+zWvejdPPGi4PV6cPCQ==",
-          "size_bytes": 544931
+          "sha256": "fb0626ff784ec1e35762555e4f7348d96b01b09e6ab9f5269911d37f7f2686dc",
+          "ed25519_sig": "8uvbFxcrZ9Qj3+8w8p+4rtHsTVfWTCl8dM99k1MHvDT71ZP2aMQRzLbOvy2oQ1OTmNoXSBLoSlc1sY4QPWrtAA==",
+          "size_bytes": 543395
         }
       }
     },
@@ -210,9 +210,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-health-0.2.6-windows-amd64.zip",
-          "sha256": "c5274b3572fd2a536ab35262743cbba02477bc03972b8aef3ffbb5864d9618d1",
-          "ed25519_sig": "PMtIscu+dPz7B+EWTXm1UxGSxY49D4IBSeYJlE/5ybxR+xkbC/vu9EgzqbY1KLtdZ/CO/SRhelpS1mIMQcjvCw==",
-          "size_bytes": 715434
+          "sha256": "e9c5daec1d7c00390691be26f74641bb4d4b84687b4ac7f2058ae0871a5e0ed4",
+          "ed25519_sig": "UnTByT51uA2VH/s6t6WDJDDGij6h+fN0QwNU6v/0DCJxb4f02f3PSsFeWdDcFLN97WjzlSRJSnS2BHQUMzSsDQ==",
+          "size_bytes": 710314
         }
       }
     },
