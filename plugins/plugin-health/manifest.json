@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_health.dll",
-      "sha256": "7098628fae75d07d28c14c3b6958ecf4420ee312091034aa168f4abad0ffd50e",
-      "ed25519_sig": "TYA5Sb+pFPqa9JpBMg8tEmB7uNBtxjxZfbby/Xqxk1K4ZajdIid8UQZ4hya6GlW8tZ6+/s6Nga/C8/klnNCsDw=="
+      "sha256": "0ce79aca89049be73f6ea6d1c2ad15c6b027477900241b3798cff342afb08544",
+      "ed25519_sig": "dxQZiHC/TgRU5dKTJ/lys994EkcssxV/m7UbIiecypXrDumWqbhvh0fZRQYNnKdwDmL+37Kh9Gflv++XMXdCCA=="
     }
   },
   "capabilities": []
