@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_quota.dll",
-      "sha256": "7b80122194ca4429751dbb89c316cd6cd0c7c76c670500d95d1591c65fa12777",
-      "ed25519_sig": "TsA1/Qb9KhUe7i9jQp/3xki27wwBvSCXsqlYc1YoZhs73+CZXMX7qm2b267raPqKZVvkf4cqvfappxu1GibYCA=="
+      "sha256": "887af1673ca7f6c8afd358fc32a797f13ee3ee0559f0a82e61391f3bcfdd4c93",
+      "ed25519_sig": "4he3VsSvJFYlxcUrFgtsh2G8Qciug2OhqcdD3Nov/ERNrc7zwrH+udMFV/sQoRn5txId62/bdjj8SmoVtMjeBA=="
     }
   },
   "capabilities": [

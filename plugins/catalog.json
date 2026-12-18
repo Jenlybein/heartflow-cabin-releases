@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T20:28:33Z",
+  "generated_at": "2026-12-18T09:05:47Z",
   "categories": [
     "productivity",
     "desktop",
@@ -24,13 +24,13 @@
         "zh-CN": "集公历与农历、二十四节气、多表盘桌面时钟、只读远程日程同步与会前提醒于一体的 Heartflow Cabin 原生插件。"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-calendar/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-calendar-0.2.6-windows-amd64.zip",
-          "sha256": "9ae5ba63b64e610fe61b4332171dbcaf26bb0835294b93332d566301a5d4c6c0",
-          "ed25519_sig": "23VhwOznvpJmKjOvJRZPehSrP7C9ZmgB34r7ytoC4yutP6hVlGizHppkrhX2NLxXLMS5xpQABk4N8dDdH+01Dw==",
-          "size_bytes": 2246013
+          "sha256": "48b41eba02a6a50f5af6efc71db7de71838a23ca26d71410e6f06f521923636b",
+          "ed25519_sig": "z6IJcd3nSFsjAOqjAfYiO0ZTZAeWSFA4CKOZmxvGY4YwHfBsnpW+m4GiG9W4Saa79BPYYa4yaSzhKaDcuz0qDA==",
+          "size_bytes": 2238845
         }
       }
     },
@@ -50,12 +50,12 @@
         "zh-CN": "硬件加速截屏、滚动长截图、文字识别 OCR 与置顶悬浮贴图画布"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-capture/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-capture-0.2.6-windows-amd64.zip",
-          "sha256": "f66b9150b5bf7fc7d5eb3ff8e612051f13401950d2c2a9ac8b670552d4c2bbc6",
-          "ed25519_sig": "9QWIMEazJF/hasyDOWowZCYeuKIQdoVZMri3aviI/uO8/KdUvS56dmsu2gpnS/YjkP9LuEm/WFzp+2Bk7iGRAg==",
+          "sha256": "aabd17d836f704ce0a2eb1a7552b0192c15d14fe1d1a6cbe9d8582fb3e942ab9",
+          "ed25519_sig": "QZrlk5DwYF2znrHw6TFdL88Nx5GKXcW0z0cAI7kV1Et2+fpUy0tpulh7ZUks8VPYXNGPzqt2niS4lstHjzssAQ==",
           "size_bytes": 3740609
         }
       }
@@ -76,12 +76,12 @@
         "zh-CN": "全文检索剪贴历史、分组片段连贴、隐私过滤与局域网加密互传"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-clipboard/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-clipboard-0.2.6-windows-amd64.zip",
-          "sha256": "ed8ef58918f4c2b829e326b86de7611677e6863b0c3d47e9be8e4aea6d1cdec9",
-          "ed25519_sig": "QVqdGG8zaas6BxNbfpjm8XzmM4S1qESYi1qP07PNB7xbCI9BaRO2o8m6a+BYXOXoNlcl/qQjYOt8i7k+/zRvDQ==",
+          "sha256": "3eb488c4b087440b82db703f1f8471e60e036a2e75051a17b6decf70cedb0039",
+          "ed25519_sig": "D9pYFABcZfNws3sIdBqXWnIPrcpQ0jOmDcA+R1flVeCx3ysKs274x4+qCEaFzSjl5tAXY3YPs7s75Yo2JItpCg==",
           "size_bytes": 6617474
         }
       }
@@ -102,12 +102,12 @@
         "zh-CN": "按规则自动归类桌面散落文件，收纳为清爽可折叠的桌面格区"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-desktop-organizer/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-desktop-organizer-0.2.6-windows-amd64.zip",
-          "sha256": "9ce4c9e0b9076905fbe8911c98ad55712b6f613a409414d0be8460f4adea68a1",
-          "ed25519_sig": "gTuf+MomGSl42CC40ZQSTVSNUnvzabfdpMAtzc3IA9TDvTO7KNcpn2tY19Zb7c+KBaxNQ1cyY/JVj0BncO2lBw==",
+          "sha256": "4b44ddf5e1f4d288f0878c4d5172b18eaa6aba27ea1dda278b24fe4ab87ee868",
+          "ed25519_sig": "rdfWhlisL0lG4l3WkdSkr1HWokF9HZKxNtTV/WjmnSEt9WZn41YtH9GJVnoMVYC3UA57yejBj8hnDfi9PYaDBQ==",
           "size_bytes": 1874357
         }
       }
@@ -128,12 +128,12 @@
         "zh-CN": "轻量流光应用停靠栏，支持自定义边缘贴靠、放大动效与快捷分组"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-dock/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-dock-0.2.6-windows-amd64.zip",
-          "sha256": "b793001dda53799121e2cb58346887f43878e0912974234af8c45b9fd068105f",
-          "ed25519_sig": "b0P0SGnlH/9KOLqyoPISa/FTdvdl+7EwQq92ERjwK1uCImWxVbm8EQg3a8GH4j5d9HzrfNrDrOBSnJbc7nQdCQ==",
+          "sha256": "31dfc067c099f3aca1098a5db64dbf4b5d14e509078b03be9295cc3ec58695fd",
+          "ed25519_sig": "qOFOLPY2UKwBmFRV6Aa+ileBNpLw5IT2DBoUO9zdSM88LhA2WlfekJRaTBi9apTidmEmuPFBHN9Rdvdlzw1MDg==",
           "size_bytes": 2130058
         }
       }
@@ -154,12 +154,12 @@
         "zh-CN": "跨灵动岛、桌面与浮层的多实例文件暂存盒，支持虚拟分类堆叠、隔离缩略图与双向 OLE 拖拽。"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-file-box/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-file-box-0.2.6-windows-amd64.zip",
-          "sha256": "8f138da6ce94c3b4251b4549bb010365905811dd24a913d2aa5ee7941c05d719",
-          "ed25519_sig": "6+0RfPVGy5KNcvevb78qGfJdOTCRPtBlNz/gB6SB9AkX989s1FaoYgTg+LItfFayPyqv/IUYiXZEvhxlcdwxAw==",
+          "sha256": "be1ef2d45b29dd0c7cc3f5cfc86e52cfecce885018c5178d356cedd1b0520b74",
+          "ed25519_sig": "sbH/9IUJGSDRqpfMQOj1/XWbwbixVg7ON8X1QH4p49mt8deVr740lqUagUSf6/wMiC7BKMnHVVhOO76LPzrOAg==",
           "size_bytes": 1575978
         }
       }
@@ -180,13 +180,13 @@
         "zh-CN": "采用等宽数字排版的番茄钟专注与休息计时器，支持灵动岛常驻胶囊、桌面组件、快捷指令面板及零空闲帧率调度。"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-focus/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-focus-0.2.6-windows-amd64.zip",
-          "sha256": "da3d869c95d6ac5eaa706ea859f8692b275da3801c89b95b24535d8cbdcab71a",
-          "ed25519_sig": "C9Ce9HVDOp2mel7L/zEynNb5A2b+dG6Ljz0/NkKzEnD07F8SUNXWKRKTFicdQiuC2EotkuQ4pUJhSwzD76vvCw==",
-          "size_bytes": 543907
+          "sha256": "504fba6bc23e9af16c9a38f87cc1fc0aae209efb393af7e48189129f3990c082",
+          "ed25519_sig": "8wOflMJiejWlHI6br4ZA13kq6zWd65OEDshVqO3oSi6swZJLJ8jtTjg9WrLsLpiLvtT8nt0uN4mAgHgmDhY4BQ==",
+          "size_bytes": 547491
         }
       }
     },
@@ -206,13 +206,13 @@
         "zh-CN": "集成每日饮水记录、可撤销打卡、久坐起身提醒、活跃时段与午休免打扰的健康助手插件。"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-health/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-health-0.2.6-windows-amd64.zip",
-          "sha256": "63976f01c240594d4829ab598158c1a079ae207d29c4c56fec7e0c76c30502bc",
-          "ed25519_sig": "HsPO8YRqtcjoeiP2rUkggWgcJ22U9k6xHH0R+qUaxnxf2DOWYKj+XQw1a8wOJ9mb60gwTVgWfHZAEHK6KEabCQ==",
-          "size_bytes": 710314
+          "sha256": "add4fceb2b8809cc16f00ce4a0787faeabd1c5f449beb493f174536eb3de27e2",
+          "ed25519_sig": "oNSRoM30FfQvMwP9gZkSlCyDGe2OdJTG+LDYwQFn6/ucwW27UFBYpaUIZbGJDLGEINGys4VtFy0yxBkQ50ocBg==",
+          "size_bytes": 711850
         }
       }
     },
@@ -232,12 +232,12 @@
         "zh-CN": "安全监控未读重要邮件，在灵动岛弹出简洁摘要与快速已读操作"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-mail/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-mail-0.2.6-windows-amd64.zip",
-          "sha256": "f293d0a1227eb88a094a5f9c747b16dc147be76334a229993f1f1db24aecc004",
-          "ed25519_sig": "UX610iIjq5wWAsBPQUFcgkBm/JIyQiN8x/2wCkrcGj/zm1O5vl/OEfDrjQJTLIGgqoBSTob9LV3ojnWOq+yWAw==",
+          "sha256": "e862411b29b6098dce3e9b470e8f9a005bacd8a9be419381b90630b4efca1550",
+          "ed25519_sig": "FjJprb1UxboIf/iqi6j0E+t90neY1on+gWqRoNhSgXxDCPnbiVJ23VTfNmWjvXak/EMRRseqYKrgCwuoa0fSCQ==",
           "size_bytes": 3960663
         }
       }
@@ -258,12 +258,12 @@
         "zh-CN": "聚合主流通讯窗口闪烁提醒，支持全屏游戏免打扰与一键直达会话"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-messenger/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-messenger-0.2.6-windows-amd64.zip",
-          "sha256": "a3cffb04c5fa288b946948f82ee5c882143d73c4cebb15f21ce33a528495085f",
-          "ed25519_sig": "NMK0RG9zGjymiG0lScTF1sRajg6hNbO+mWzVDGn5KIyKfgr2X2g1Xc5+M1LHeeZGaP8xv5Q1qNhKp98YM+y3AQ==",
+          "sha256": "7689dee609cba0267af45a10ffad829b44e19005ec84d2c094fb872073e4271d",
+          "ed25519_sig": "MMIL46LwxB0lYXBxn8PfnDXURgF+wIJuUds4FWv9DZOUpJf7Rf0oANDd3SZR+BdPgvov382jKHYP7s+40a9fBA==",
           "size_bytes": 3174372
         }
       }
@@ -284,13 +284,13 @@
         "zh-CN": "统一系统媒体会话、分栏同步歌词、岛上歌词与垂直音量浮层的三端音乐控制中心。"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-music/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-music-0.2.6-windows-amd64.zip",
-          "sha256": "a74470c084a5efe2a393af1169362cec8870b6d5e38726991f5a1262ded9d0a5",
-          "ed25519_sig": "fuNZn2bsGsb867U1pP/EmGPUZ/M6lThz3j2xD7EdbIW9C2A/m6uFZ4PQuBljVLFdjLrg7R5GcYwRukvDjM/5Aw==",
-          "size_bytes": 1358015
+          "sha256": "6d4953c6ab9a6858ace434c0da035d148c97532aebdee540272b9e0a0823306f",
+          "ed25519_sig": "bnvKZ4cTB5/Qatifx1A3cBPfbowPcObP5aU905/B0BjRDuFMGAqsYjz4ldfKAP1hvQmuoYz9Dj+Ios6q436sDQ==",
+          "size_bytes": 1359551
         }
       }
     },
@@ -310,13 +310,13 @@
         "zh-CN": "实时监控 CPU、显卡、内存、磁盘、网络与进程占用，支持总览与五大详情页及多样式胶囊显示"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-performance/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-performance-0.2.6-windows-amd64.zip",
-          "sha256": "dd16f8a1078328041bf0cb6c9dc049a4f19cf503ee54bc99f51f5e0778a5d0cc",
-          "ed25519_sig": "M1a/+KubDTBm/jIdCRr3wm6RHebKq3C1tJUZdHHkHh2HEcahEHNF/61oBxCT4uuppLdS9+NR2T/HvJoiGTNmCw==",
-          "size_bytes": 1694313
+          "sha256": "47018da6b0ac2d017f7517b5e664f3e86aee36fda3c25faf71af402a9fe169a3",
+          "ed25519_sig": "LFwOC4Ybw1avR0VUhF14RuUxrQNnnUxNiJD00NR68l1uatk4s8WwD/8eeJYa0W1/0jDPX9Z7t5xggf9fOCXoDw==",
+          "size_bytes": 1715305
         }
       }
     },
@@ -336,12 +336,12 @@
         "zh-CN": "全屏实时缩放放大、屏幕画笔白板标注与独立沙箱硬件录屏"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-presenter/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-presenter-0.2.6-windows-amd64.zip",
-          "sha256": "3b82014eb7fdd81f6f9b4dac15f5b1f12921bfee0d9be4c40d45d37376c04ed5",
-          "ed25519_sig": "7SBqV2OSXGmRipUih0CNGNE7kVewfdpfxoM/uNsLr9/bZkz99GIT/NfUqDbFoFEYY32P+kN5nkzKUA46hZY1Aw==",
+          "sha256": "af774bcbb3c625bc0147e3f73501ea2b55f764ed908cfe04b413322ca160aa69",
+          "ed25519_sig": "CxJgtysmtKv4Dpd+ZXAYbCA0Q5I1X5wi4hjr4N3pkehlZbR8QaDF1JzIqeKSUKc0aOIpbriSMPELMhx4/gcjAQ==",
           "size_bytes": 1453594
         }
       }
@@ -362,12 +362,12 @@
         "zh-CN": "追踪各模型接口令牌消耗与预算阈值，超限前主动温和预警"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-quota/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-quota-0.2.6-windows-amd64.zip",
-          "sha256": "8964244722775465ddce195869576f84b1aae9e362c8ddaa8dbff2b1307e5b7a",
-          "ed25519_sig": "SeAZYJadbpjN3imCmyeMN+4FynKpY8S17HdhiiCYBaQyA882e8tyI10gdfaxCtIf+gFkvMPiezE/uQEAeUaYBw==",
+          "sha256": "25409ad78cf22baba9ef877edf831a22b74d1648973b53ddbe1eb9e8e07e9d90",
+          "ed25519_sig": "JDoojvO15UsOZTEdC7P1UK68AbNGCGOvOV6fPWm+uMpHJeiwjWuZNLfcZxv3xhldu3dcQJYSnjYWbcKCI8VRAg==",
           "size_bytes": 2038685
         }
       }
@@ -388,12 +388,12 @@
         "zh-CN": "毫秒级聚合检索本地应用、文件、命令、笔记与剪贴板历史"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-search-launcher/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-search-launcher-0.2.6-windows-amd64.zip",
-          "sha256": "224d2af06e4554fc6f3d73540066302c5462978649cb7010fc12cc65f9bae350",
-          "ed25519_sig": "Jj/6spT3yOnSZSUQCRwhFNfJeciWgOs2fp3LpKiaeHiT10um7xVepgizLw7hpezpvq+h1eBEDQQ820/OOC5uCg==",
+          "sha256": "112fbd359b483cb56e5db1f295e581aa2a3f724c72bdf8c40e374a4d2ae16598",
+          "ed25519_sig": "866YZ14pbgFDB7ZAbFaH2I5kTS3WD5xWmUN00wNWbZX4ul+OuDw5V9fnCeoVRvZQeSFnxfr6vnqj4n6q6EfvDg==",
           "size_bytes": 1867744
         }
       }
@@ -414,12 +414,12 @@
         "zh-CN": "选中任意文本时浮现轻量上下文工具条，一键翻译、总结或收藏"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-selection/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-selection-0.2.6-windows-amd64.zip",
-          "sha256": "b86feef5a7a433d0f6d1cb693e868362856c074801c1ea4b6ebca66613a3f5bb",
-          "ed25519_sig": "syeg0mfLbrXlLsBA4bFSfG/XffgbRwd+UjVlOBj0nxcJaP55wqvhkDJGatw8fKvSVVlgon1ocB10WDyjI+qTDA==",
+          "sha256": "2abfc0a09de48b9062925bb79fd30a6e76abb5f155c95391699f36bf62aab95f",
+          "ed25519_sig": "ZfR1nbVSPd9Z7WXtE0Qv/pfQmK0seRXXzIzH2CX7nG4ECElFq83UA1Y0wKlE40TPAwuuwFXptRCvLzVSDmt7BA==",
           "size_bytes": 4641288
         }
       }
@@ -440,12 +440,12 @@
         "zh-CN": "接管系统原生音量和屏幕亮度提示，呈现细腻弹簧灵动胶囊"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-system-hud/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-system-hud-0.2.6-windows-amd64.zip",
-          "sha256": "de88b3aaa726dc287659a6bf534e6ed3e1d42de0c3cd581d1971a96649c4a940",
-          "ed25519_sig": "MONY2qGkF1o4GYgNkd+/iNezPpzX+dfX9SWNrgRoOnRQ5gmP+CrW4kIf7oG6yD/xNTONH91tHQ5vZDGoC5C+Bg==",
+          "sha256": "94dfe5eea084358a4f11ca0b7b4c51b26a3002fbfc3dd0bd0c3fe0bcb736a1c0",
+          "ed25519_sig": "CskZ1kxHvdpdOKYbyHP532FueALPdZR0X56VpSfXf9m3aQjjb/wexotz5pd6K7F2OhD6CL3fBh6qoMPkUxwMBg==",
           "size_bytes": 1291534
         }
       }
@@ -466,12 +466,12 @@
         "zh-CN": "轻量待办任务管理、自然语言截止时间解析与逾期顺延提醒"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-todo-notes/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-todo-notes-0.2.6-windows-amd64.zip",
-          "sha256": "1d87d22672c5f533654c7beddbbab622d0e4dde94691495bdb6220d611bbccbf",
-          "ed25519_sig": "DhUe09AvCq5szAPIM5jGScIlOCPhgry1vVoivuQk5chM2m6iHNdDR5r1zWjLL+Bd8tXZIH0/gWcKDcCtqURTCQ==",
+          "sha256": "16d1f8d64d4a024b1b429fcb6fe3b7497b59e8d009f4dd07a9ad2a29b5f040de",
+          "ed25519_sig": "rzawpwjZ/0XHEL0f7DBN76wC/GtkqCO/j15eFJhrcauSsCUXQhr/oIGHBGp8gq0BtPj7XnzZ6cPBZlCnUAieCg==",
           "size_bytes": 5939724
         }
       }
@@ -492,13 +492,13 @@
         "zh-CN": "基于 Open-Meteo 的实时天气、12 小时逐时与 7 日预报、450 ms 太阳弧线及多端联动组件。"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-weather/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-weather-0.2.6-windows-amd64.zip",
-          "sha256": "e8a1c9e04bc3406197305a05585056bdae6c73c411590dddfbca2f3311a5cf5e",
-          "ed25519_sig": "tDmxHKHBlH5ZBzLcLzg/uadSYNrGTAbwspBIjHe341GwdoA1vsUXw4h6CAz0oxLAxsFqqjiEYCsoMmPh4CckCA==",
-          "size_bytes": 1730917
+          "sha256": "2ec917cd7e73bb9db223f0328454f6fec143b364d6b1adbd19c08c4279ce5ea1",
+          "ed25519_sig": "EKd4swyhynvjXs8IgwyItCDPaO0sLiCa3o/Y3Vc994xK/ZAIirryp7Q8V3uqSnMcgIVK4qQKC0RMVCWpLM6PCQ==",
+          "size_bytes": 1735013
         }
       }
     },
@@ -518,12 +518,12 @@
         "zh-CN": "耳机、键鼠等蓝牙外设连接弹窗与低电量提前提醒"
       },
       "readme_url": "https://raw.githubusercontent.com/Jenlybein/heartflow-cabin-releases/main/plugins/plugin-wireless/README.md",
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-18",
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-wireless-0.2.6-windows-amd64.zip",
-          "sha256": "dc02fdfe6f33890e163628ede79075bdfff1f9d6fde9c662d4a50f1c6d89ab23",
-          "ed25519_sig": "k/2JSnfDrqYr9GjTmskEuy4x5kRrWK5u1T+Ay7klOgegFanqXnR0afVNrLYV99WtuvnPLrsgIE3N2cOU8/RSDQ==",
+          "sha256": "772a555ed75c56c38b79e55e90e8d0aceb26c42ddcc3399eb01fac64cfc4c2fc",
+          "ed25519_sig": "hKlo9Qqef3AA/H9rWz0cDnXJ1itHSPQh+SBLkjr99JL2ZOYKdtuMXsabqlG/Ixc2cJ6yt6CECKjDDkv4EIzlBw==",
           "size_bytes": 1505127
         }
       }

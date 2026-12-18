@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_calendar.dll",
-      "sha256": "dc5de2124e757e0bd591a0e8d919ec3128a449c49b413f28b8fe6f671234034e",
-      "ed25519_sig": "rAkcy/nkFbHyA1GPDTQSSp3hidwVZqfaYv7mzlXPJgdH71f6otBKoy16knmzgNHj422tk2+gIXNgexKprsdOCQ=="
+      "sha256": "12f7d27ac3c6d4da7082f5d04bc03b6b91c652312322ae06130980810e6b809c",
+      "ed25519_sig": "yiQapazCG5KgTgo0nBE76UxcTs1FDBlFMG0SNEjEtXiu3WsfhJE4F+AGeGXjROv3IHDwVGHFyS93v9mxO6UiBQ=="
     }
   },
   "capabilities": [
