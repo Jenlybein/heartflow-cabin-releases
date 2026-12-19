@@ -6,24 +6,25 @@
   "min_cabin_version": "0.2.6",
   "category": "productivity",
   "name": {
-    "en-US": "File Box & Shelf",
-    "zh-CN": "文件暂存盒"
+    "en-US": "File Box & Organizer",
+    "zh-CN": "文件格子与整理"
   },
   "summary": {
-    "en-US": "Multi-surface File Box, Island File Shelf, virtual category stacks, isolated thumbnails, and bidirectional OLE drag-and-drop.",
-    "zh-CN": "跨灵动岛、桌面与浮层的多实例文件暂存盒，支持虚拟分类堆叠、隔离缩略图与双向 OLE 拖拽。"
+    "en-US": "Unified multi-instance File Boxes, Island File Shelf, preview-first desktop organization with undoable history, and opt-in auto-filing (off by default).",
+    "zh-CN": "跨灵动岛、桌面与浮层的多实例文件格子与桌面整理工具，支持规则预览执行、批次撤销与默认关闭的自动整理。"
   },
   "library": {
     "windows-amd64": {
       "file": "plugin_file_box.dll",
-      "sha256": "bf8003e7c085403208aad069dbc5133b60b9ad98c91355361d121ab88de709ac",
-      "ed25519_sig": "I3wfNxTuduTGmbeqZAf7kreyLs9tkU5eHkZPPEO6sB0LG57EDA4OgBjdeBIMplOXpGNg5Q2btQ0DBL3YzqDkCQ=="
+      "sha256": "df6e8777c2fea4ca75d42d1d8fdabea6e1cb954e72dedfd9db7e75ad2e196a1c",
+      "ed25519_sig": "LklnqnzkOdofVa2Eu6d2o5+HG6E+V22oYGKDlHr07wTIrPuWPa0zm6z2eQKFJHsOWAdhBL/s5tH1xbS1ygaQCw=="
     }
   },
   "capabilities": [
     "fs-watch",
     "file-box",
     "desktop-widget",
+    "desktop-organizer",
     "search-provider",
     "drop-handler"
   ]

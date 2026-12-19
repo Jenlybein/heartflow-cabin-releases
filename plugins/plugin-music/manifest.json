@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_music.dll",
-      "sha256": "1d937f49ae558019cd342ea295f0fcdceb2fa62597bf28ef16dc061492d2bf85",
-      "ed25519_sig": "Un/D3Unp3uEAl5iYAUvy93zb8/WdFFubUsdwgKBxUM6D5z7V3QLhVConWmNsdtoyUrG9eCr/X5Dt+pGROdOHAg=="
+      "sha256": "2401152751726dd44628ebbc0642de80721af59e4cd0bc1062e5f06aa9e0138b",
+      "ed25519_sig": "lUyTKxAT4stLvbQ3n/5JFAbQRs1MoIodLJMB4Ou14cnPKPhdf4hjbptto07LxJer1SNXDv8hAk0DKnDqwWxNCw=="
     }
   },
   "capabilities": [

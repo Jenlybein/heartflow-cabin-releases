@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_performance.dll",
-      "sha256": "58f1ab1e9df814323bd46bb64d076ea15797665772a62af24e88ed5fdd54fb97",
-      "ed25519_sig": "5OdmEYT9fojJC9GoA+V8Gq6qK6KVW5yHCapRB/+/tb7ysdvdZPHg0fD7LQDszSGstYAPFZehFq86MbbiifOnBg=="
+      "sha256": "32c87119ed0159d014ff1240c560e7919d0147ef03fcbe79186b2f00d268e40a",
+      "ed25519_sig": "+ZEJxGmMe+MZ2t+aZOzkfLMKNRJIvwjm4UnwRQOODsUNsRz7vSPUJivKgm/OAUbi+Ja93fMyLyuAcbgeogqRBA=="
     }
   },
   "capabilities": [

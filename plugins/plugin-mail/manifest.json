@@ -16,8 +16,8 @@
   "library": {
     "windows-amd64": {
       "file": "plugin_mail.dll",
-      "sha256": "46d7a5c8865c68d66f6f0bf45f964c2002e497df6d174edd4dccdd5a71baaf0f",
-      "ed25519_sig": "bTYEl6NZ646hV31toFTWstnLyN9+L10AbheD3gO03k+0uMasXksFdT5XRXRpIh8F5YYt5jzOAtQ96f/vGrd2AQ=="
+      "sha256": "761db15aa1e82362809a0cae377ec2fd0c6d439712d6f0ade430c9cb50e0a3bc",
+      "ed25519_sig": "a3UZvUFoJqgS86nXRsnNxA7fx3i1K6occUqb6E4VANTAoEiPWNzotkIKdn7ehLAEH6bhwKU//wpf9AykfvfrCg=="
     }
   },
   "capabilities": [
