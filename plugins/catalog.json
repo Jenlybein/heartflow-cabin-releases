@@ -132,9 +132,9 @@
       "assets": {
         "windows-amd64": {
           "url": "https://github.com/Jenlybein/heartflow-cabin-releases/releases/download/plugins-v0.2.6/plugin-file-box-0.2.6-windows-amd64.zip",
-          "sha256": "5054241a2fdaa72f9f7093d2947c99edc4fbbbecdb9d61e1678cf8c5f9c7a555",
-          "ed25519_sig": "7zHRr+vSjCr53D73y4UnSRPhKS8C8HnSkl8ReSw8ShcJgwxEkS7kWPejenW+9FBjRL2eDxM3sPUJXm99fVa5DA==",
-          "size_bytes": 2640305
+          "sha256": "7b7dbbdd76fdd0429459e62116eae6a5c4aade7c92f15dc48dfcc9ad8fefb54c",
+          "ed25519_sig": "hB0AyX6GeVCgZ6/NyMa6YgxD6zaXtBfmWvXq4MKQGGiL4e6EW6h34jSMuwvCpz2r2ruyCyxrtCxDcwyl2gdUAQ==",
+          "size_bytes": 2671537
         }
       }
     },
